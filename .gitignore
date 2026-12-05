@@ -1,0 +1,7 @@
+data/raw/
+data/cache/
+__pycache__/
+.pytest_cache/
+results/batches/
+results/site_flags_by_crd.csv
+results/hand_labels_site_hits.csv
